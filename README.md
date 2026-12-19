@@ -66,11 +66,15 @@
 
 Liven is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
 
-**Areas:** Company
+**Areas:** dining wallet · venue marketplace
 
 ## Liven on APIs.io
 
 Everything profiled for Liven is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/liven/](https://apis.io/providers/liven/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Liven API](https://apis.io/apis/liven/liven-api/) — Liven provides a loyalty and payments platform; documentation is hosted at the help site.
 
 ### Published properties
 
@@ -86,29 +90,34 @@ Authentication, trust centre, and vulnerability disclosure.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://equityzen.com/company/liven)
+- [Website](https://liven.love)
+- [Documentation](https://help.liven.love/)
+- [Support](https://help.liven.love/en/)
+- [Blog](https://liven.love/blog)
+- [Terms of service](https://liven.love/terms)
+- [Privacy policy](https://liven.love/privacy)
 
 ## API Evangelist rating
 
-**Kin Score 0.4** — minimal · rubric 0.30.0 · scored 2026-12-06
+**Kin Score 11.9** — emerging · rubric 0.30.0 · scored 2026-12-19
 
 | Facet | Score |
 |---|---|
-| Discoverability | 26.8 |
+| Discoverability | 50.0 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 0.0 |
-| Developer ergonomics | 0.0 |
-| Access clarity | 0.0 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 16.7 |
+| Access clarity | 17.0 |
 
-**Agent readiness 0.0** — human-only
+**Agent readiness 8.1** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | — |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | — |
+| MCP Server | documented (partial credit) |
 | Auth Clarity | — |
 | Idempotency | — |
 | Error Semantics | — |
@@ -121,18 +130,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | — |
-| Protected Resource Metadata | — |
+| Protected Resource Metadata | verified |
 | Dynamic Client Registration | — |
-| Agentic Commerce | — |
+| Agentic Commerce | platform (partial credit) |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
 | Onboarding Descriptor | — |
 | Dns Aid Index | na |
-| Markdown Negotiation | na |
+| Markdown Negotiation | yes |
 | Unattended Agent Grants | na |
 
-**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 12.5** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/liven/](https://apis.io/providers/liven/).
 
